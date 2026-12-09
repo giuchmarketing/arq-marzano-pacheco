@@ -2,6 +2,13 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TT7NJJDM');</script>
+<!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Empezá a pensar tu render en 5 minutos — Federico Marzano Pacheco</title>
 <meta name="description" content="Casa, local o edificio: respondé un cuestionario de 5 minutos y recibí un render conceptual de tu proyecto.">
@@ -87,6 +94,10 @@ input:focus,textarea:focus,select:focus{outline:3px solid var(--goldl);border-co
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TT7NJJDM"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <div class="bg" aria-hidden="true"></div>
 <header>
 <div class="bar"><a href="index.html" style="color:#A0823F"><img src="logo-mp.png" alt="" style="border-radius:0;width:auto;height:40px">Federico Marzano Pacheco</a><small id="stepLbl"></small></div>
@@ -297,7 +308,7 @@ function send(){collect();
  <p class="lead">Se abrió WhatsApp con tus respuestas. Mandá el mensaje y Federico te responde con tu render conceptual.</p>
  <div class="nav"><a class="btn p" href="${url}" target="_blank" rel="noopener">Abrir WhatsApp de nuevo</a><a class="btn s" href="index.html">Volver al inicio</a></div>`;
  document.getElementById('pbar').style.width='100%';
- (window.dataLayer=window.dataLayer||[]).push({event:'generate_lead',lead_type:'cuestionario_render'});
+ if(!window.__leadSent){window.__leadSent=true;(window.dataLayer=window.dataLayer||[]).push({event:'generate_lead',lead_type:'cuestionario_render'});}
  window.open(url,'_blank');
 }
 f.addEventListener('submit',e=>e.preventDefault());
